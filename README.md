@@ -9,4 +9,5 @@ honest in a way slightly too honest to be safe.
 
 > I missed the deadline because I spent Tuesday making the spreadsheet beautiful, Wednesday admiring it, and Thursday learning its numbers were from March.
 
-`main.py` writes the entry to `/output/entry.txt` deterministically.
+`main.py` writes the entry (153 characters, one line) to
+`/output/entry.txt` deterministically, with mode 0644.
